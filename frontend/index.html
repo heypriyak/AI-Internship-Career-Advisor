@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Internship Career Chatbot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1>🎓 AI Internship Career Advisor</h1>
+                <p class="subtitle">Your personal guide to internships, skills, and career growth</p>
+            </div>
+        </header>
+
+        <!-- Main Chat Container -->
+        <div class="chat-container">
+            <!-- Chat Messages Area -->
+            <div id="chatMessages" class="chat-messages">
+                <!-- Welcome Message -->
+                <div class="message bot-message">
+                    <div class="message-avatar">🤖</div>
+                    <div class="message-content">
+                        <p><strong>Hi there! 👋</strong></p>
+                        <p>I'm your AI Career Advisor, here to help with:</p>
+                        <ul>
+                            <li>💼 Internship preparation and applications</li>
+                            <li>🛠️ Technical skills and learning roadmaps</li>
+                            <li>📝 Resume and portfolio building</li>
+                            <li>🎯 Project ideas and career guidance</li>
+                            <li>💡 Interview preparation tips</li>
+                        </ul>
+                        <p>Ask me anything about your AI/ML career journey!</p>
+                        
+                    </div>
+                </div>
+            </div>
+
+            <!-- Input Area -->
+            <div class="input-container">
+                <div class="quick-questions">
+                    <button class="quick-btn" onclick="askQuestion('What skills do I need for an ML internship?')">
+                        🛠️ ML Skills
+                    </button>
+                    <button class="quick-btn" onclick="askQuestion('How do I prepare my resume for AI roles?')">
+                        📝 Resume Tips
+                    </button>
+                    <button class="quick-btn" onclick="askQuestion('Give me project ideas for my portfolio')">
+                        💡 Project Ideas
+                    </button>
+                    <button class="quick-btn" onclick="askQuestion('How to prepare for technical interviews?')">
+                        🎯 Interview Prep
+                    </button>
+                </div>
+                
+                <div class="input-wrapper">
+                    <textarea 
+                        id="userInput" 
+                        placeholder="Ask about internships, skills, projects, resume tips..."
+                        rows="1"
+                    ></textarea>
+                    <button id="sendBtn" onclick="sendMessage()">
+                        <span id="sendBtnText">Send</span>
+                        <span id="sendBtnLoader" class="loader" style="display: none;"></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Powered by OpenAI API & FAISS Vector Search | Built with ❤️ for Inarva Solutions Assessment</p>
+            <p class="footer-note">Responses are generated using Retrieval-Augmented Generation (RAG) with keyword-based document retrieval.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+# Link to Project Explanation Video
+
+**Video Link:** [Add your YouTube/Google Drive link here]
+
+**Duration:** [X minutes]
+
+**Topics Covered:**
+- Problem statement and target users
+- RAG architecture walkthrough
+- Azure AI services demonstration
+- Live chatbot demo
+- Key learnings and challenges
+
+---
+
+## Alternative Access
+
+If the primary link doesn't work, here's a backup:
+
+**Backup Link:** [Add backup link if applicable]
+
+---
+
+## Video Transcript (Optional)
+
+You can optionally add a brief transcript or key timestamps here:
+
+- 0:00 - Introduction
+- 1:00 - Problem Statement
+- 2:30 - Architecture Overview
+- 5:00 - Live Demo
+- 8:00 - Learnings & Closing
+
+---
+
+**Note:** Video was recorded on [Date] as part of the Inarva Solutions AI/ML Internship Assessment.
